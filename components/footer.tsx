@@ -12,7 +12,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center mb-4">
               <img
-                src="/logoTipo2.png"             // <-- tu logo PNG aquí
+                src="/logotipo2.png"             // <-- tu logo PNG aquí
                 alt="Logo"
                 className="h-14 w-auto object-contain"  // tamaño perfecto en footer
               />

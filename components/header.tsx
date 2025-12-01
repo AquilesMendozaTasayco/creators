@@ -13,7 +13,7 @@ export default function Header() {
         <div className="flex items-center justify-between">
           <div className="flex items-center">
             <img
-              src="/logoTipo4.png"
+              src="/logotipo4.png"
               alt="Logo"
               className="h-16 w-auto object-contain"
             />
